@@ -11,14 +11,14 @@
   <line x1="20" y1="42" x2="475" y2="42" stroke="#30363d" stroke-width="1"/>
   
     <text x="20" y="55" font-family="Segoe UI, Ubuntu, sans-serif" font-size="11" fill="#e8e2ff">Solidity</text>
-    <text x="120" y="55" font-family="Segoe UI, Ubuntu, sans-serif" font-size="11" fill="#9D50FF" text-anchor="end">48.7%</text>
+    <text x="120" y="55" font-family="Segoe UI, Ubuntu, sans-serif" font-size="11" fill="#9D50FF" text-anchor="end">48.8%</text>
     <rect x="130" y="39" width="300" height="12" fill="#9D50FF" rx="3" opacity="0.8"/>
     <rect x="130" y="39" width="300" height="12" fill="url(#grad)" rx="3"/>
     
     <text x="20" y="77" font-family="Segoe UI, Ubuntu, sans-serif" font-size="11" fill="#e8e2ff">TypeScript</text>
-    <text x="120" y="77" font-family="Segoe UI, Ubuntu, sans-serif" font-size="11" fill="#9D50FF" text-anchor="end">25.5%</text>
-    <rect x="130" y="61" width="156.96959773410313" height="12" fill="#9D50FF" rx="3" opacity="0.8"/>
-    <rect x="130" y="61" width="156.96959773410313" height="12" fill="url(#grad)" rx="3"/>
+    <text x="120" y="77" font-family="Segoe UI, Ubuntu, sans-serif" font-size="11" fill="#9D50FF" text-anchor="end">25.4%</text>
+    <rect x="130" y="61" width="156.17390165295794" height="12" fill="#9D50FF" rx="3" opacity="0.8"/>
+    <rect x="130" y="61" width="156.17390165295794" height="12" fill="url(#grad)" rx="3"/>
     
     <text x="20" y="99" font-family="Segoe UI, Ubuntu, sans-serif" font-size="11" fill="#e8e2ff">JavaScript</text>
     <text x="120" y="99" font-family="Segoe UI, Ubuntu, sans-serif" font-size="11" fill="#9D50FF" text-anchor="end">17.2%</text>
