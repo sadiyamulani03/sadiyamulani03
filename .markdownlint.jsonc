@@ -7,6 +7,7 @@
   "MD026": false,
   "MD040": false,
   "MD025": false,
+  "MD060": false,
   "MD009": { "br_spaces": 2 },
   "MD012": { "maximum": 3 },
   "MD046": { "style": "fenced" }
