@@ -2,13 +2,13 @@
 
 <img width="100%" src="https://raw.githubusercontent.com/sadiyamulani03/sadiyamulani03/main/assets/banner.svg" alt="Sadiya Mulani banner" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=800&color=9D50FF&center=true&vCenter=true&width=640&lines=B.Sc.+Blockchain+Technology+Student;Building+on+the+Stellar+Ecosystem+%E2%9C%A8;From+First+Wallet+to+Mainnet+%F0%9F%9A%80;Open+to+Web3+Internship+Opportunities" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=800&color=9D50FF&center=true&vCenter=true&width=640&lines=B.Sc.+Blockchain+Technology+Student;Building+Across+Stellar,+Midnight+%26+EVM;Privacy,+Security+%26+Public+Goods;Open+to+Web3+Internship+Opportunities" alt="Typing SVG" />
 
 <br/>
 
-[![LinkedIn](https://img.shields.io/badge/-LinkedIn-6C63FF?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sadiya-mulani-9a67a3381)
+[![LinkedIn](https://img.shields.io/badge/-LinkedIn-6C63FF?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sadiyamulani)
 [![GitHub](https://img.shields.io/badge/-GitHub-9D50FF?style=for-the-badge&logo=github&logoColor=white)](https://github.com/sadiyamulani03)
-[![Portfolio](https://img.shields.io/badge/-Portfolio-FF61D2?style=for-the-badge&logo=vercel&logoColor=white)](https://sadiyamulani03.github.io/Portfolio/)
+[![Portfolio](https://img.shields.io/badge/-Portfolio-FF61D2?style=for-the-badge&logo=vercel&logoColor=white)](https://portfolio-sadiyamulani03s-projects.vercel.app)
 [![Email](https://img.shields.io/badge/-Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sadiyamulani03@gmail.com)
 
 </div>
@@ -17,7 +17,7 @@
 
 ## 👩‍💻 About Me
 
-> **I am a SY B.Sc. Blockchain Technology Student (Sem-III)** at SPPU, Pune  •  **FY CGPA: 9.86**  •  Pune, Maharashtra
+> **SY B.Sc. (Honours) Blockchain Technology Student (Sem-III)** at SPPU, Pune  •  **FY CGPA: 9.86**  •  Open to Web3 / blockchain internships
 
 ```txt
 ┌─────────────────────────────────────────────────────────────┐
@@ -25,7 +25,7 @@
 │  📊  FY CGPA:      9.86                                     │
 │  ⭐  Stellar:       7 Belts  →  Mainnet Deployment          │
 │  🌙  Midnight:      Bootcamp Graduate  •  ZK/Privacy        │
-│  🧭  DevCon:        Road to DevCon  •  In Progress          │
+│  🧭  Builder:       Stellar • Midnight • NEAR • EVM        │
 │  💼  Status:        Open to Web3/Blockchain Internships     │
 └─────────────────────────────────────────────────────────────┘
 ```
@@ -61,7 +61,7 @@
 
 ### Frameworks & Tools
 
-![Next.js](https://img.shields.io/badge/Next.js_15-000000?style=flat-square&logo=nextdotjs&logoColor=white)
+![Next.js](https://img.shields.io/badge/Next.js_16-000000?style=flat-square&logo=nextdotjs&logoColor=white)
 ![React](https://img.shields.io/badge/React_19-61DAFB?style=flat-square&logo=react&logoColor=black)
 ![Tailwind](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=flat-square&logo=tailwind-css&logoColor=white)
 ![Zustand](https://img.shields.io/badge/Zustand-State-000?style=flat-square)
@@ -88,7 +88,10 @@
 | **Soroban Smart Contracts** | 🟢 Active | Escrow workflows, loyalty tokens, and upgradeable contract patterns |
 | **Midnight (ZK/Privacy)** | 🟡 Learning | Private smart contracts, zero-knowledge proofs |
 | **DeFi Primitives** | 🟡 Learning | AMMs, lending, staking on Stellar |
-| **Road to DevCon** | 🔴 In Progress | Building portfolio projects, networking |
+| **EVM & Smart Contracts** | 🟢 Active | Solidity, Foundry, escrow and public-goods protocols |
+| **Privacy & ZK** | 🟢 Active | Midnight Compact, Semaphore V4, privacy-preserving applications |
+| **NEAR Ecosystem** | 🟡 Building | IntentGuard prototype and NEAR tooling |
+| **Road to DevCon** | 🟡 Builder Track | Build Battle submissions and Road to Devcon XI projects |
 | **Web3 Internships** | 🔴 Seeking | Open to opportunities — let's connect! |
 
 ---
@@ -99,8 +102,8 @@
 
 | Project | Description | Tech | Live | Stats |
 |---------|-------------|------|------|-------|
-| **[Stellar-Journey-to-Mastery](https://github.com/sadiyamulani03/Stellar-Journey-to-Mastery)** | 7-belt journey: wallet → payments → Soroban logging → payroll escrow → loyalty rewards → disputes → Mainnet. 48 commits, full CI/CD. | `TypeScript` `Rust` `Soroban` `Next.js 15` `Tailwind` `Zustand` `React Query` | [![Vercel](https://img.shields.io/badge/Live-Vercel-000?style=flat-square&logo=vercel)](https://stellar-journey-to-mastery.vercel.app/) | ![Stars](https://img.shields.io/github/stars/sadiyamulani03/Stellar-Journey-to-Mastery?style=flat-square) ![Forks](https://img.shields.io/github/forks/sadiyamulani03/Stellar-Journey-to-Mastery?style=flat-square) ![Last Commit](https://img.shields.io/github/last-commit/sadiyamulani03/Stellar-Journey-to-Mastery?style=flat-square) |
-| **[IntoTheMidnight-SPPU](https://github.com/sadiyamulani03/IntoTheMidnight-SPPU)** | Midnight Bootcamp project — privacy-preserving blockchain (ChainShield), zero-knowledge proofs, private smart contracts. Live on Vercel & GitHub Pages. | `TypeScript` `Midnight` `ZK` `Privacy` `Compact` | [![Vercel](https://img.shields.io/badge/Live-Vercel-000?style=flat-square&logo=vercel)](https://chainshield-supply-chain.vercel.app/) [![Pages](https://img.shields.io/badge/Live-GitHub_Pages-000?style=flat-square&logo=github)](https://sadiyamulani03.github.io/IntoTheMidnight-SPPU/) | ![Stars](https://img.shields.io/github/stars/sadiyamulani03/IntoTheMidnight-SPPU?style=flat-square) ![Forks](https://img.shields.io/github/forks/sadiyamulani03/IntoTheMidnight-SPPU?style=flat-square) ![Last Commit](https://img.shields.io/github/last-commit/sadiyamulani03/IntoTheMidnight-SPPU?style=flat-square) |
+| **[Stellar-Journey-to-Mastery](https://github.com/sadiyamulani03/Stellar-Journey-to-Mastery)** | 7-belt journey: wallet → payments → Soroban logging → payroll escrow → loyalty rewards → disputes → Mainnet. 48 commits, full CI/CD. | `TypeScript` `Rust` `Soroban` `Next.js 16` `Tailwind` `Zustand` `React Query` | [![Vercel](https://img.shields.io/badge/Live-Vercel-000?style=flat-square&logo=vercel)](https://stellar-journey-to-mastery.vercel.app/) | ![Stars](https://img.shields.io/github/stars/sadiyamulani03/Stellar-Journey-to-Mastery?style=flat-square) ![Forks](https://img.shields.io/github/forks/sadiyamulani03/Stellar-Journey-to-Mastery?style=flat-square) ![Last Commit](https://img.shields.io/github/last-commit/sadiyamulani03/Stellar-Journey-to-Mastery?style=flat-square) |
+| **[IntoTheMidnight-SPPU](https://github.com/sadiyamulani03/IntoTheMidnight-SPPU)** | Midnight privacy track and ChainShield: privacy-preserving supply-chain traceability, supplier certification, lifecycle tracking and compliance scoring; 67 automated tests. | `TypeScript` `Midnight` `ZK` `Privacy` `Compact` | [![Vercel](https://img.shields.io/badge/Live-Vercel-000?style=flat-square&logo=vercel)](https://chainshield-supply-chain.vercel.app/) [![Pages](https://img.shields.io/badge/Live-GitHub_Pages-000?style=flat-square&logo=github)](https://sadiyamulani03.github.io/IntoTheMidnight-SPPU/) | ![Stars](https://img.shields.io/github/stars/sadiyamulani03/IntoTheMidnight-SPPU?style=flat-square) ![Forks](https://img.shields.io/github/forks/sadiyamulani03/IntoTheMidnight-SPPU?style=flat-square) ![Last Commit](https://img.shields.io/github/last-commit/sadiyamulani03/IntoTheMidnight-SPPU?style=flat-square) |
 
 ### 🔐 Cryptography & Security Systems
 
@@ -113,11 +116,29 @@
 
 | Project | Description | Tech | Live/Explorer | Stats |
 |---------|-------------|------|---------------|-------|
-| **[TradeEscrow](https://github.com/sadiyamulani03/TradeEscrow)** | Trust-minimized trade escrow for cross-border commerce, with on-chain deal lifecycle and shipment-document fingerprints. | `Solidity` `Foundry` `TypeScript` `Fastify` `MySQL` `Next.js` | [![Vercel](https://img.shields.io/badge/Live-Vercel-000?style=flat-square&logo=vercel)](https://tradeescrow-dapp.vercel.app/) | ![Stars](https://img.shields.io/github/stars/sadiyamulani03/TradeEscrow?style=flat-square) ![Last Commit](https://img.shields.io/github/last-commit/sadiyamulani03/TradeEscrow?style=flat-square) |
+| **[TradeEscrow](https://github.com/sadiyamulani03/Stablecoin-Merchant-Payment-Gateway)** | Non-custodial stablecoin escrow for cross-border trade: milestone-based release, shipment evidence fingerprints, refunds and neutral arbiter dispute splits. Polygon Amoy prototype; mock token, unaudited contracts. | `Solidity` `Foundry` `TypeScript` `Fastify` `MySQL 8` `Next.js 16` `viem` | [Live DApp](https://tradeescrow-dapp.vercel.app/) | ![Last Commit](https://img.shields.io/github/last-commit/sadiyamulani03/Stablecoin-Merchant-Payment-Gateway?style=flat-square) |
 | **[erc20-polygon-amoy](https://github.com/sadiyamulani03/erc20-polygon-amoy)** | ERC-20 token (GLD) on Polygon Amoy testnet — OpenZeppelin, Remix, MetaMask. Lab project for Layer 2 deployment. | `Solidity` `OpenZeppelin` `Polygon` `Remix` | [![PolygonScan](https://img.shields.io/badge/View-PolygonScan-8247E5?style=flat-square&logo=polygon)](https://amoy.polygonscan.com/) | ![Stars](https://img.shields.io/github/stars/sadiyamulani03/erc20-polygon-amoy?style=flat-square) ![Forks](https://img.shields.io/github/forks/sadiyamulani03/erc20-polygon-amoy?style=flat-square) |
 | **[Crowdfunding-Smart-Contract](https://github.com/sadiyamulani03/Crowdfunding-Smart-Contract)** | First Web3 project — crowdfunding contract with deposit/withdraw/refund logic, goal-based funding, deadline enforcement. | `Solidity` `Remix` `Web3` | [![Remix](https://img.shields.io/badge/Open-Remix-F97316?style=flat-square&logo=ethereum)](https://remix.ethereum.org/) | ![Stars](https://img.shields.io/github/stars/sadiyamulani03/Crowdfunding-Smart-Contract?style=flat-square) ![Forks](https://img.shields.io/github/forks/sadiyamulani03/Crowdfunding-Smart-Contract?style=flat-square) |
 | **[The-Multi-Chain](https://github.com/sadiyamulani03/The-Multi-Chain)** | Multi-chain exploration & interaction tools. | `HTML` `JavaScript` `Web3` | — | ![Stars](https://img.shields.io/github/stars/sadiyamulani03/The-Multi-Chain?style=flat-square) ![Forks](https://img.shields.io/github/forks/sadiyamulani03/The-Multi-Chain?style=flat-square) |
 | **[TheWalletFeed](https://github.com/sadiyamulani03/TheWalletFeed)** | Wallet activity feed — multi-category transfers (ETH, ERC-20, ERC-721, ERC-1155, internal) via Alchemy API. Full pagination, CLI + Web UI. Road to DevCon I. | `TypeScript` `Next.js 16` `Alchemy SDK` `Vercel` | [![Vercel](https://img.shields.io/badge/Live-Vercel-000?style=flat-square&logo=vercel)](https://the-wallet-feed.vercel.app) | ![Stars](https://img.shields.io/github/stars/sadiyamulani03/TheWalletFeed?style=flat-square) ![Forks](https://img.shields.io/github/forks/sadiyamulani03/TheWalletFeed?style=flat-square) ![Last Commit](https://img.shields.io/github/last-commit/sadiyamulani03/TheWalletFeed?style=flat-square) |
+
+### 🛡️ Privacy, Security & NEAR
+
+| Project | Description | Tech | Status |
+|---------|-------------|------|--------|
+| **[IntentGuard](https://github.com/sadiyamulani03/Near-Hackathon-Intentguard)** | NEAR hackathon project: Web3 threat-protection prototype with smart-contract source scanning, risk findings, dashboard and cross-chain identity interface. 80 automated tests; live wallet/RPC and transaction-analysis integrations remain in progress. | `Next.js 16` `TypeScript` `NEAR AI` `Vitest` | Prototype |
+| **[ChainSecureX](https://github.com/sadiyamulani03/ChainSecureX)** | Encrypted multi-client chat and tamper-evident records, combining hybrid encryption, signatures and blockchain hash chaining. | `Python` `AES-256` `RSA` `SHA-256` `SQLite` | Project |
+
+### 🏗️ Public Goods, Funding & Buildathons
+
+| Project | Description | Tech | Status |
+|---------|-------------|------|--------|
+| **[MandiMint](https://github.com/RASHISADIYA/MandiMint)** | MST Buildathon 2.0 team project: agricultural batch traceability and farmer-allocation records, with role-based manager access and mass-conservation checks. Deployed on MST Testnet and MST Mainnet. | `Solidity` `Hardhat` `Ethers.js` `MST Blockchain` | [Live DApp](https://mandi-mint.vercel.app) · [Mainnet contract](https://mstscan.com/address/0x06289D9c452369abcb9bc1b5D6Adf80982C5679C) |
+| **[Upstream — Pay It Upstream](https://github.com/sadiyamulani03/Devcon-8-Build-Battle-2)** | Devcon 8 Build Battle 2: immutable ETH sponsorship splits among a project maintainer, contributors and upstream open-source dependencies; recipients withdraw independently. | `Solidity` `Foundry` `OpenZeppelin` | Sepolia-targeted submission |
+| **[NightShield](https://github.com/sadiyamulani03/Devcon-8-Build-Battle-3)** | Devcon 8 Build Battle 3: anonymous ward voting for 38 members using Semaphore V4 zero-knowledge membership proofs, nullifiers and a relayer. | `Solidity` `Semaphore V4` `zk-SNARKs` `viem` | Build Battle submission |
+| **[Road to Devcon XI — Problem 1](https://github.com/sadiyamulani03/RoadToDevconXI-Problem1)** | Quadratic-funding dApp concept for community project contributions and matching-pool allocation. | `Solidity` `Foundry` `React` `Vite` | Sepolia-targeted project |
+| **[Road to Devcon XI — Problem 2](https://github.com/sadiyamulani03/RoadToDevconXI-Problem2)** | Quadratic funding with contributor eligibility proofs, contribution aggregation, Sybil-resistance measures and pull-based matching claims; 43 Foundry tests documented. | `Solidity` `Foundry` `React` `wagmi` `viem` | Sepolia-targeted project |
+| **[Road to Devcon XI — Problem 3](https://github.com/sadiyamulani03/RoadToDevconXI-Problem3)** | Retroactive public-goods funding through dependency graphs, jury judgments, deterministic weighting, dispute windows and Merkle-based claims; 10 acceptance checks documented as passing. | `Solidity` `Foundry` `TypeScript` `Merkle proofs` | Project |
 
 ### 🐍 Python, Data Science & Networking
 
@@ -131,7 +152,7 @@
 
 | Project | Description | Tech | Live | Stats |
 |---------|-------------|------|------|-------|
-| **[Portfolio](https://github.com/sadiyamulani03/Portfolio)** | Cyberpunk/neon theme — boot sequence, particle system, 3D engine, flip cards, multi-page, vanilla JS. 63 commits. | `HTML` `CSS` `JavaScript` `Vite` | [![Pages](https://img.shields.io/badge/Live-GitHub_Pages-000?style=flat-square&logo=github)](https://sadiyamulani03.github.io/Portfolio/) | ![Stars](https://img.shields.io/github/stars/sadiyamulani03/Portfolio?style=flat-square) ![Forks](https://img.shields.io/github/forks/sadiyamulani03/Portfolio?style=flat-square) ![Last Commit](https://img.shields.io/github/last-commit/sadiyamulani03/Portfolio?style=flat-square) |
+| **[Portfolio](https://github.com/sadiyamulani03/Portfolio)** | Cyberpunk/neon theme — boot sequence, particle system, 3D engine, flip cards, multi-page, vanilla JS. 63 commits. | `HTML` `CSS` `JavaScript` `Vite` | [![Pages](https://img.shields.io/badge/Live-GitHub_Pages-000?style=flat-square&logo=github)](https://portfolio-sadiyamulani03s-projects.vercel.app) | ![Stars](https://img.shields.io/github/stars/sadiyamulani03/Portfolio?style=flat-square) ![Forks](https://img.shields.io/github/forks/sadiyamulani03/Portfolio?style=flat-square) ![Last Commit](https://img.shields.io/github/last-commit/sadiyamulani03/Portfolio?style=flat-square) |
 | **[CarMeet-website](https://github.com/sadiyamulani03/CarMeet-website)** | Car meetup showcase — galleries, videos, community features, responsive HTML/CSS. SPPU Web Technology coursework. | `HTML` `CSS` `JavaScript` | [![Pages](https://img.shields.io/badge/Live-GitHub_Pages-000?style=flat-square&logo=github)](https://sadiyamulani03.github.io/CarMeet-website/) | ![Stars](https://img.shields.io/github/stars/sadiyamulani03/CarMeet-website?style=flat-square) ![Forks](https://img.shields.io/github/forks/sadiyamulani03/CarMeet-website?style=flat-square) |
 
 ### 📚 Academic Coursework
@@ -139,7 +160,7 @@
 | Project | Description | Stats |
 |---------|-------------|-------|
 | **[BSc-Blockchain-Technology-Academics](https://github.com/sadiyamulani03/BSc-Blockchain-Technology-Academics)** | Complete coursework, implementations, projects from degree program. | ![Stars](https://img.shields.io/github/stars/sadiyamulani03/BSc-Blockchain-Technology-Academics?style=flat-square) ![Forks](https://img.shields.io/github/forks/sadiyamulani03/BSc-Blockchain-Technology-Academics?style=flat-square) |
-| **[NewMoonToFullMoon](https://github.com/sadiyamulani03/NewMoonToFullMoon)** | SPPU coursework — TypeScript fundamentals. | ![Stars](https://img.shields.io/github/stars/sadiyamulani03/NewMoonToFullMoon?style=flat-square) ![Forks](https://img.shields.io/github/forks/sadiyamulani03/NewMoonToFullMoon?style=flat-square) |
+| **[NewMoonToFullMoon](https://github.com/sadiyamulani03/NewMoonToFullMoon)** | Midnight builder-program journey: completed all 6 milestones and Demo Day; built MidnightTrace, a privacy-first blockchain forensics and case-management dApp with user validation. | ![Stars](https://img.shields.io/github/stars/sadiyamulani03/NewMoonToFullMoon?style=flat-square) ![Forks](https://img.shields.io/github/forks/sadiyamulani03/NewMoonToFullMoon?style=flat-square) |
 | **[Hotel-Five-Flavours-of-India](https://github.com/sadiyamulani03/Hotel-Five-Flavours-of-India)** | Early HTML/CSS project — hotel website. | ![Stars](https://img.shields.io/github/stars/sadiyamulani03/Hotel-Five-Flavours-of-India?style=flat-square) ![Forks](https://img.shields.io/github/forks/sadiyamulani03/Hotel-Five-Flavours-of-India?style=flat-square) |
 
 ---
@@ -147,7 +168,9 @@
 ## 🎓 Certifications
 
 - Into the Midnight Bootcamp-SPPU
-- Road to DevCon-I
+- New Moon to Full Moon on Midnight — 6 milestones and Demo Day
+- Stellar Journey to Mastery — 7 belts
+- Road to DevCon builder program
 
 ---
 
@@ -168,17 +191,24 @@
 |-------|-------------|------|
 | Stellar Journey to Mastery | 7 Belts Completed (White → Mainnet) | 2026 |
 | Midnight Bootcamp (SPPU) | Graduate — ChainShield Supply Chain on Midnight | 2026 |
-| Road to DevCon I | Problem 3: Chain Event Monitor (Selected) | 2026 |
-| Road to DevCon I | Problem: Wallet Activity Feed (TheWalletFeed) | 2026 |
+| Road to DevCon I | Chain Event Monitor and TheWalletFeed builder projects | 2026 |
+| MST Buildathon 2.0 | MandiMint team project deployed on MST Testnet and Mainnet | 2026 |
+| Devcon 8 Build Battle | Upstream (Build Battle 2) and NightShield (Build Battle 3) submissions | 2026 |
+| Road to Devcon XI | Three project builds: quadratic funding and retroactive public-goods funding | 2026 |
+| Agent Maxxing | Top 10 Builder recognition and IBW ticket | 2026 |
+| New Moon to Full Moon | All 6 milestones completed; Demo Day | 2026 |
+| NEAR Hackathon | IntentGuard Web3 threat-protection prototype; 80 tests | 2026 |
 | B.Sc. Blockchain Technology | FY CGPA: 9.86 (SPPU) | 2025 |
 
 ---
 
 ## 🤝 Mentorship & Community
 
-- 🎓 **Midnight Bootcamp (SPPU)** — Collaborated with peers on ChainShield privacy-preserving supply chain
+- 🎓 **Midnight Bootcamp (SPPU)** — Built ChainShield, a privacy-preserving supply-chain traceability project
+- 🌑 **New Moon to Full Moon** — Completed all six builder milestones and Demo Day with MidnightTrace
 - 🌟 **Stellar Journey to Mastery** — Active participant in Rise In Stellar program, helping newcomers
-- 🛣️ **Road to DevCon I** — Building portfolio projects for DevCon eligibility
+- 🛣️ **Road to DevCon** — Built projects across Devcon I and XI tracks, plus Devcon 8 Build Battle submissions
+- 🏆 **Agent Maxxing** — Recognized as a Top 10 Builder; received an IBW ticket
 - 💬 **Open Source** — Documenting my blockchain and software development journey publicly across my repositories
 
 ---
@@ -219,9 +249,9 @@
 
 <div align="center">
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-6C63FF?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sadiya-mulani-9a67a3381)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-6C63FF?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sadiyamulani)
 [![GitHub](https://img.shields.io/badge/GitHub-9D50FF?style=for-the-badge&logo=github&logoColor=white)](https://github.com/sadiyamulani03)
-[![Portfolio](https://img.shields.io/badge/Portfolio-FF61D2?style=for-the-badge&logo=vercel&logoColor=white)](https://sadiyamulani03.github.io/Portfolio/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-FF61D2?style=for-the-badge&logo=vercel&logoColor=white)](https://portfolio-sadiyamulani03s-projects.vercel.app)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sadiyamulani03@gmail.com)
 
 </div>
