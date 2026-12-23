@@ -43,6 +43,7 @@
 <div align="center">
 
 ### Blockchain & Web3
+
 ![Stellar](https://img.shields.io/badge/Stellar-000000?style=flat-square&logo=stellar&logoColor=7D00FF)
 ![Soroban](https://img.shields.io/badge/Soroban-Rust-6C63FF?style=flat-square)
 ![Midnight](https://img.shields.io/badge/Midnight-ZK/Privacy-1a1a2e?style=flat-square&logoColor=9D50FF)
@@ -50,6 +51,7 @@
 ![OpenZeppelin](https://img.shields.io/badge/OpenZeppelin-Contracts-363636?style=flat-square)
 
 ### Languages & Core
+
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
@@ -58,6 +60,7 @@
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
 
 ### Frameworks & Tools
+
 ![Next.js](https://img.shields.io/badge/Next.js_15-000000?style=flat-square&logo=nextdotjs&logoColor=white)
 ![React](https://img.shields.io/badge/React_19-61DAFB?style=flat-square&logo=react&logoColor=black)
 ![Tailwind](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=flat-square&logo=tailwind-css&logoColor=white)
@@ -66,6 +69,7 @@
 ![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
 
 ### Data & DevOps
+
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
 ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
 ![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=flat-square)
@@ -81,7 +85,7 @@
 
 | Area | Status | Details |
 |------|--------|---------|
-| **Soroban Smart Contracts** | 🟢 Active | Production-grade escrow, loyalty tokens, upgradeable contracts |
+| **Soroban Smart Contracts** | 🟢 Active | Escrow workflows, loyalty tokens, and upgradeable contract patterns |
 | **Midnight (ZK/Privacy)** | 🟡 Learning | Private smart contracts, zero-knowledge proofs |
 | **DeFi Primitives** | 🟡 Learning | AMMs, lending, staking on Stellar |
 | **Road to DevCon** | 🔴 In Progress | Building portfolio projects, networking |
@@ -109,6 +113,7 @@
 
 | Project | Description | Tech | Live/Explorer | Stats |
 |---------|-------------|------|---------------|-------|
+| **[TradeEscrow](https://github.com/sadiyamulani03/TradeEscrow)** | Trust-minimized trade escrow for cross-border commerce, with on-chain deal lifecycle and shipment-document fingerprints. | `Solidity` `Foundry` `TypeScript` `Fastify` `MySQL` `Next.js` | [![Vercel](https://img.shields.io/badge/Live-Vercel-000?style=flat-square&logo=vercel)](https://tradeescrow-dapp.vercel.app/) | ![Stars](https://img.shields.io/github/stars/sadiyamulani03/TradeEscrow?style=flat-square) ![Last Commit](https://img.shields.io/github/last-commit/sadiyamulani03/TradeEscrow?style=flat-square) |
 | **[erc20-polygon-amoy](https://github.com/sadiyamulani03/erc20-polygon-amoy)** | ERC-20 token (GLD) on Polygon Amoy testnet — OpenZeppelin, Remix, MetaMask. Lab project for Layer 2 deployment. | `Solidity` `OpenZeppelin` `Polygon` `Remix` | [![PolygonScan](https://img.shields.io/badge/View-PolygonScan-8247E5?style=flat-square&logo=polygon)](https://amoy.polygonscan.com/) | ![Stars](https://img.shields.io/github/stars/sadiyamulani03/erc20-polygon-amoy?style=flat-square) ![Forks](https://img.shields.io/github/forks/sadiyamulani03/erc20-polygon-amoy?style=flat-square) |
 | **[Crowdfunding-Smart-Contract](https://github.com/sadiyamulani03/Crowdfunding-Smart-Contract)** | First Web3 project — crowdfunding contract with deposit/withdraw/refund logic, goal-based funding, deadline enforcement. | `Solidity` `Remix` `Web3` | [![Remix](https://img.shields.io/badge/Open-Remix-F97316?style=flat-square&logo=ethereum)](https://remix.ethereum.org/) | ![Stars](https://img.shields.io/github/stars/sadiyamulani03/Crowdfunding-Smart-Contract?style=flat-square) ![Forks](https://img.shields.io/github/forks/sadiyamulani03/Crowdfunding-Smart-Contract?style=flat-square) |
 | **[The-Multi-Chain](https://github.com/sadiyamulani03/The-Multi-Chain)** | Multi-chain exploration & interaction tools. | `HTML` `JavaScript` `Web3` | — | ![Stars](https://img.shields.io/github/stars/sadiyamulani03/The-Multi-Chain?style=flat-square) ![Forks](https://img.shields.io/github/forks/sadiyamulani03/The-Multi-Chain?style=flat-square) |
@@ -153,6 +158,8 @@
 <div align="center">
   <img src="https://raw.githubusercontent.com/sadiyamulani03/sadiyamulani03/main/dist/trophies.svg" alt="Trophies" />
 
+</div>
+
 ---
 
 ## 🏆 Selected Achievements
@@ -172,7 +179,7 @@
 - 🎓 **Midnight Bootcamp (SPPU)** — Collaborated with peers on ChainShield privacy-preserving supply chain
 - 🌟 **Stellar Journey to Mastery** — Active participant in Rise In Stellar program, helping newcomers
 - 🛣️ **Road to DevCon I** — Building portfolio projects for DevCon eligibility
-- 💬 **Open Source** — Documenting full blockchain learning journey publicly across 17 repositories
+- 💬 **Open Source** — Documenting my blockchain and software development journey publicly across my repositories
 
 ---
 
@@ -181,9 +188,11 @@
 <div align="center">
 
 ### Contribution Streak
-<img height="160" src="https://streak-stats.demolab.com/?user=sadiyamulani03&theme=radical&hide_border=true&background=0d1117&stroke=9D50FF&ring=FF61D2&fire=FF61D2&currStreakLabel=e8e2ff" />
+
+<img height="160" alt="GitHub contribution streak" src="https://streak-stats.demolab.com/?user=sadiyamulani03&theme=radical&hide_border=true&background=0d1117&stroke=9D50FF&ring=FF61D2&fire=FF61D2&currStreakLabel=e8e2ff" />
 
 ### Contribution Snake
+
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sadiyamulani03/sadiyamulani03/main/dist/github-contribution-grid-snake-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/sadiyamulani03/sadiyamulani03/main/dist/github-contribution-grid-snake.svg" />
@@ -191,9 +200,11 @@
 </picture>
 
 ### Contribution Activity Graph
+
 <img src="https://raw.githubusercontent.com/sadiyamulani03/sadiyamulani03/main/dist/activity-graph.svg" alt="Activity Graph" />
 
 ### Auto-Generated Profile Stats (via GitHub Action)
+
 <p align="center">
   <img src="https://raw.githubusercontent.com/sadiyamulani03/sadiyamulani03/main/dist/profile-stats.svg" height="160" alt="Profile Stats" />
   <img src="https://raw.githubusercontent.com/sadiyamulani03/sadiyamulani03/main/dist/top-languages.svg" height="160" alt="Top Languages" />
